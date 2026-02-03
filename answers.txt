@@ -1,0 +1,3 @@
+a. Pros and Cons of Agile development:
+    i. Pros: adapt to change quickly and makes communication/planning easier
+    ii. Cons: can be hard to predict timelines and may not be accurate if not all the information is available/known
