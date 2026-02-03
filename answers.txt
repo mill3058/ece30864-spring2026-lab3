@@ -1,3 +1,6 @@
 a. Pros and Cons of Agile development:
     i. Pros: adapt to change quickly and makes communication/planning easier
     ii. Cons: can be hard to predict timelines and may not be accurate if not all the information is available/known
+b. Role and responsibilities of the Scrum Master vs the Product Owner:
+    i. Scrum Master: Helps the team follow scrum and runs meetings
+    ii. Product Owner: Decides what the team should work on
